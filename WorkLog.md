@@ -2,7 +2,7 @@
 <div markdown="1">
 
 - [<img src="https://img.shields.io/badge/sangcode33-181717?style=flat-square&logo=GitHub&logoColor=white"/></a>](https://github.com/sangcode33/)
-- Position: Back-End
+- Position: Front-End
 - Stack: 
 - Contributions:
 
@@ -32,7 +32,7 @@
 <div markdown="1">
 
 - [<img src="https://img.shields.io/badge/riaoh-181717?style=flat-square&logo=GitHub&logoColor=white"/></a>](https://github.com/riaoh/)
-- Position: Front-End
+- Position: Back-End
 - Stack: 
 - Contributions:
 
