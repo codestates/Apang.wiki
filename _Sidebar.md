@@ -9,3 +9,4 @@
   * [Flowchart](https://github.com/codestates/Apang/wiki/--Flow-Chart)
   * [DB schema](https://github.com/codestates/Apang/wiki/--DB-Schema)
   * [API Documents]()
+  * [Architecture]()
