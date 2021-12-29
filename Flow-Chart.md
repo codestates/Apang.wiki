@@ -1,4 +1,7 @@
 [주소]()
-
 ## 로그인 / 회원가입
-<img src="https://user-images.githubusercontent.com/69062156/147667695-ad7284cd-1b4e-4273-b67b-3709fbf687b8.png" width="150px" height="150px" alt="로그인플로우차트"></img>
+<img src="https://user-images.githubusercontent.com/69062156/147667703-2469422e-6e9f-4551-b7e9-1cbcd2292f5f.png"></img>
+## 회원정보수정 / 회원탈퇴
+<img src="https://user-images.githubusercontent.com/69062156/147667695-ad7284cd-1b4e-4273-b67b-3709fbf687b8.png"></img>
+## 일반회원 / 의사회원 기능
+<img src="https://user-images.githubusercontent.com/69062156/147667702-8422bb21-6074-43d3-add8-b11b2489c8f8.png"></img>
