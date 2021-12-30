@@ -4,4 +4,4 @@
 ## 회원정보수정 / 회원탈퇴
 <img src="https://user-images.githubusercontent.com/69062156/147667695-ad7284cd-1b4e-4273-b67b-3709fbf687b8.png"></img>
 ## 일반회원 / 의사회원 기능
-<img src="https://user-images.githubusercontent.com/69062156/147667702-8422bb21-6074-43d3-add8-b11b2489c8f8.png"></img>
+<img src="https://user-images.githubusercontent.com/69062156/147723175-225a8e1f-9ab6-4e48-810a-0990ad2b3c93.png"></img>
