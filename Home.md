@@ -2,8 +2,6 @@
 ## LOGO
 <img src="https://user-images.githubusercontent.com/69062156/147725641-c1d1aa7c-3349-43e2-8738-0468dc91a388.png"></img>
 
-<img src="https://user-images.githubusercontent.com/69062156/147725720-74bcb0a6-75e2-4573-b2ea-697d88c257bc.png"></img>
-
 ## About
 ## 광고가 아닌 진짜 방문한 사람들의 후기를 보고싶으신가요?
 - 내 근처에 병원을 바로바로 찾아 보고 그 병원을 실제로 방문한 사람들의 후기를 들어보세요.<br />
