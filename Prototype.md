@@ -1,5 +1,3 @@
-- Prototype
-
 주소 : [프로토타입](https://miro.com/welcomeonboard/OUNDMjY0VmJId2NpOUlqYVk0ZVpTSUtHM0t0TFdEYXRpcjN5b3lTaTJZb0k3bWY1bHdjc01aelMxMUF2YVZaT3wzNDU4NzY0NTE0ODI1MjAxMzA1?invite_link_id=902542273162)
 
 ![메인페이지](https://user-images.githubusercontent.com/85673812/147723682-4279ae8a-23ad-4827-8d09-be0a053604e2.png)
