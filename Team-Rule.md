@@ -61,6 +61,15 @@
 
 </pre>
 
-# node & npm 버전 통일
+# node & npm 및 스택 버전 통일
 - Node v16.13.0
 - NPM v8.3.0
+- express v4.17.2
+- sequelize v6.12.4
+- sequelize-cli v6.3.0
+- jsonwebtoken v8.5.1
+- mysql v2.18.1
+- mysql2 v2.3.3
+- react-router-dom v6.2.1
+- axios v0.24.0
+- styled-component v2.8.0
