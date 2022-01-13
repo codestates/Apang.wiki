@@ -13,7 +13,7 @@
 
 - [<img src="https://img.shields.io/badge/gusdnvkfks-181717?style=flat-square&logo=GitHub&logoColor=white"/></a>](https://github.com/gusdnvkfks/)
 - Position: Back-End
-- Stack: 
+- Stack: React, EmailJS, Sequelize, mysql, multer, styled-components
 - Contributions:
 
 </div>
