@@ -4,7 +4,9 @@
 - [<img src="https://img.shields.io/badge/sangcode33-181717?style=flat-square&logo=GitHub&logoColor=white"/></a>](https://github.com/sangcode33/)
 - Position: Front-End
 - Stack: 
-- Contributions:
+<details>
+<summary>Contributions</summary>
+
 
  - 스타일 theme 활용 템플릿 작성
    - 글로벌 스타일 컴포넌트 작성
