@@ -44,8 +44,36 @@
 
 - [<img src="https://img.shields.io/badge/gusdnvkfks-181717?style=flat-square&logo=GitHub&logoColor=white"/></a>](https://github.com/gusdnvkfks/)
 - Position: Back-End
-- Stack: React, EmailJS, Sequelize, mysql, multer, styled-components
-- Contributions:
+- Stack: React, EmailJS, JavaScript, Node.js, Express, Sequelize, MySQL, Multer, Axios, Git, JWT, EmailJS, AWS-EC2, AWS-RDS, AWS-S3, AWS-Loadbalancer, AWS-Route53, AWS-CloudFront
+<details>
+<summary>Contributions</summary>
+
+
+- SR
+    - 프로젝트 아이디어 기획
+    - DB 설계
+    - Sequelize를 통한 DB구축
+    - API 문서 작성
+- 백엔드
+    - express를 이용해 서버 구축
+    - 일반유저 및 의사 회원가입
+    - 의사 회원 관리자가 회원가입 승낙 시 가입 완료 메일 보내주기
+    - 일반유저 및 의사 회원정보(프로필 사진, 닉네임, 비밀번호)수정
+    - 일반 유저 및 의사 정보요청
+    - 사용자 프로필 수정 시 이전 이미지 파일 삭제 시키기
+    - 리뷰 삭제 시 이미지 파일도 같이 삭제하기
+- 프론트 엔드
+    - QnA 페이지 진료과목 카테고리 버튼 클릭 시 해당 과목으로 질문 필터링 해주기
+    - QnA 질문 모달 창에서 해시태그 입력 후 질문 등록 시 해당 질문 카드에 해시태그 보여주기
+    - 질문 카드에 의사 답글 갯수 보여주기
+    - 카카오 지도 API 받아와서 마커된 장소의 정보 보여주기
+    - 사용자의 위도, 경도값을 받아와서 현재 위치기반의 장소 검색하기
+- 배포
+    - EC2 인스턴스 생성
+    - 로드밸런서를 이용하여 https 서버 배포
+    - S3 버킷 생성 정적 웹페이지 호스팅
+    - CloudFront 배포 생성
+    - RDS DB 서버 구축
 
 </div>
 
