@@ -92,21 +92,55 @@
 
 - [<img src="https://img.shields.io/badge/riaoh-181717?style=flat-square&logo=GitHub&logoColor=white"/></a>](https://github.com/riaoh/)
 - Position: Back-End
-- Stack: ReactJS, HTML, CSS, Nodejs, Express, Mysql, JWT, AWS
-- Contributions:
-  - **Basic**
-    - 아이디어 기획(서비스, 로고, 서비스명)
-    - 와이어프레임 작성
-    - 프로토타입 작성
-    - Flow chart 작성
-    - API 문서 작성 
-    - DB 스키마 작성 
+- Stack: ReactJS, HTML, CSS, Nodejs, Express, Mysql, JWT, AWS, React, Axios, Sequelize, Git
+<details>
+<summary>Contributions</summary>
 
-  - **Front**
-  - **Back**
-    - 소셜 로그인(카카오) 기능
-    - 로그인 기능
-    - 이미지 업로드 기능
-    - 댓글 기능
-    - 이메일 전송 기능
+
+- 공동작업
+  - 프로젝트 아이디어 기획
+  - API 문서 작성
+  - DB 스키마 작성
+  - 시스템 아키텍처 작성
+  - Sequelize를 이용하여 DB 구축
+  - flow chart 작성
+  - 와이어프레임 및 프로토타입 설계
+  - 클라이언트 배포
+  - 서버 배포
+
+- 로그인 기능
+  - REST API 카카오 소셜 로그인 구현 : 앱키 중 하나인 REST API키를 이용하여 카카오 인증서버로부터 인가코드, 토큰을 받아 카카오 소셜로그인 구현
+  - 일반 유저, 의사, 관리자 로그인 구현
+
+- 로그아웃 기능
+  - 카카오 소셜 로그아웃 : 앱키중 하나인 Admin 키를 이용하여 카카오 인증서버에 Axios POST요청을 보냄으로써 로그아웃 구현
+  - 일반 유저, 의사, 관리자 로그아웃 구현
+
+- Review 페이지
+  - Review CRUD 구현
+  - 병원 클릭 시, 병원이름을 같이 서버에 보내어 해당 병원의 리뷰만 Sequelize의 where 조건문을 이용하여 보여지도록 구현
+  - Sequelize의 include 속성을 이용하여 1:N관계인 users-reviews 테이블을 join한 후, 리뷰에 해당되는 유저의 닉네임도 같이 보여지도록 구현
+  - 관리자 로그인 시, 모든 리뷰 삭제가능하도록 구현
+
+- 의사 마이페이지
+  - useEffect를 사용하여 의사마이페이지 랜딩 시, 리뷰, 질문을 Axios를 이용해 서버에 요청. Sequelize의 where조건문을 이용하여 전체 답변 중 의사유저가 작성한 내용만 필터링하여 나타나도록 구현
+  - 상위 컴포넌트로부터 props로 받은 유저정보를 회원정보란에 보이도록 구현
+  - 본인이 작성한 답변 삭제 가능하도록 구현
+
+- 일반유저 마이페이지
+  - useEffect를 사용하여 마이페이지 랜딩 시, 리뷰, 질문을 Axios를 이용해 서버에 요청. Sequelize의 where조건문을 이용하여 전체 리뷰 및 질문 중 유저가 작성한 내용만 필터링하여 나타나도록 구현
+  - 상위 컴포넌트로부터 props로 받은 유저정보를 회원정보란에 보이도록 구현
+  - 카카오 소셜로그인 유저의 사용자정보(이름, 이메일)를 요청하여 회원정보란에 보이도록 구현
+  - 본인이 작성한 질문을 삭제할 경우, 해당 답변도 같이 삭제되도록 구현
+
+- Q&A 페이지
+  - 질문 Create, Read, Delete 구현
+  - 답변 Create, Read, Update, Delete 구현
+  - Sequelize의 order 속성을 이용하여 가장 최근에 작성한 질문이 가장 위에 보이도록 구현
+  - Sequelize의 include 속성을 이용하여 1:N관계의 테이블을 join한 후, 질문에 해당되는 유저의  프로필사진, 닉네임도 같이 보이도록 구현. 답변에 해당되는 의사선생님의 프로필사진, 이름 또한 같이 보여지도록 구현
+  - 관리자 로그인 시, 모든 질문 / 답변 삭제할 수 있도록 기능 구현
+  - 질문 작성 후, 회원을 탈퇴할 경우 질문은 유지되지만 ‘탈퇴한 유저’로 이름이 변경되게끔 구현 
+
+
+
 </div>
