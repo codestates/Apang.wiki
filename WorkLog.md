@@ -3,7 +3,7 @@
 
 - [<img src="https://img.shields.io/badge/sangcode33-181717?style=flat-square&logo=GitHub&logoColor=white"/></a>](https://github.com/sangcode33/)
 - Position: Front-End
-- Stack: JavaScript React React-router React-hooks Styled-Components Multer Axios AWS Git
+- Stack: JavaScript, React, React-router, React-hooks, Styled-Components, Multer, Axios, AWS, Git
 <details>
 <summary>Contributions</summary>
 
