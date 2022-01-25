@@ -82,8 +82,37 @@
 
 - [<img src="https://img.shields.io/badge/codedot21-181717?style=flat-square&logo=GitHub&logoColor=white"/></a>](https://github.com/codedot21/)
 - Position: Front-End
-- Stack: 
-- Contributions:
+- Stack: JavaScript, React, CSS, HTML, React-router, React-hooks, Styled-Components, Axios, AWS, Git, Adobe Photoshop
+<details>
+<summary>Contributions</summary>
+
+- SR
+    - 프로젝트 아이디어 기획
+    - API 문서 작성
+    - 와이어프레임
+    - 프로토타입
+- 템플릿 작성
+    - 글로벌 스타일 컴포넌트
+    - 페이지 및 컴포넌트 별 스타일 작성
+    - 웹, 모바일 반응형 구분
+- 일반, 의사 마이페이지
+    - 일반 유저 마이페이지 구현
+    - 유저 리뷰, Q&A 확인 구현
+    - 의사 마이페이지 구현
+    - 의사 Q&A 답변 확인 구현
+- 관리자 페이지
+    - 관리자 페이지 구현
+- Footer
+    - Footer 컴포넌트 구현
+    - 로고(Home) 및 개인(개인 Github) 연결
+- 지도 API
+    - 사용자 위치 정보 (위치기반)
+    - 위치정보 기반으로 (사용자)근처 병원 자동 검색
+    - 병원 목록화 및 병원 상세페이지 구현
+    - 리뷰 작성 구현
+- 페이지 UX/UI css 적용
+    - 로고, 컬러 제작
+    - 일러스트 이미지 포토샵 작업
 
 </div>
 
